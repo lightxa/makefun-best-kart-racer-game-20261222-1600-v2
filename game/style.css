@@ -1,0 +1,18 @@
+/* Tidepool Turbo GP page shell: the game canvas fills the window, centred. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; background: #0a1026; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  display: grid; place-items: center; overflow: hidden;
+  background: radial-gradient(120% 120% at 50% 0%, #2b1055 0%, #141b3d 55%, #070b1e 100%);
+}
+#stage { position: relative; width: min(100vw, calc(100vh * 16 / 9)); }
+#game {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  border-radius: 10px; box-shadow: 0 24px 80px rgba(0, 0, 0, .55);
+  background: #7597de; cursor: pointer; touch-action: none;
+}
+#fallback {
+  position: absolute; inset: auto 0 -2.2em 0; margin: 0; text-align: center;
+  color: rgba(255, 255, 255, .0); font-size: 14px; pointer-events: none;
+}
